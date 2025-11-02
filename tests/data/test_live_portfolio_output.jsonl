@@ -1,0 +1,3 @@
+{"ticker":"AAPL","shares":10,"price":178.50,"market_value":1785.0,"change_percent":19.0}
+{"ticker":"GOOGL","shares":5,"price":142.30,"market_value":711.5,"change_percent":1.64}
+{"ticker":"TSLA","shares":8,"price":235.00,"market_value":1880.0,"change_percent":-6.0}

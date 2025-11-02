@@ -1,0 +1,11 @@
+pathway[xpack-llm]
+requests
+tavily-python
+python-dotenv
+streamlit
+pandas
+plotly
+pytest
+ruff
+fastapi
+uvicorn
