@@ -1,4 +1,4 @@
-# Sentient Portfolio Analyst
+# Sentiment Portfolio Analyst
 
 An end-to-end, streaming-native portfolio copilot featuring a Pathway pipeline and Streamlit dashboard. It ingests live market prices and financial news, maintains a stateful portfolio view, builds a RAG index, and generates grounded analyst explanations.
 
